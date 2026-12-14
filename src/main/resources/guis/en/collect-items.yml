@@ -1,0 +1,18 @@
+title: "&8ᴏʀᴅᴇʀs -> Collect Items"
+previous-page:
+  name: "&#00FF81ʙᴀᴄᴋ"
+  lore:
+    - "&fClick to go to the previous page"
+next-page:
+  name: "&#00FF81ɴᴇxᴛ"
+  lore:
+    - "&fClick to go to the next page"
+drop-loot:
+  name: "&#00FF8Cᴅʀᴏᴘ ʟᴏᴏᴛ"
+  lore:
+    - "&fClick to drop all loot on the page"
+
+sell-all:
+  name: "&#00FF77sᴇʟʟ ᴀʟʟ"
+  lore:
+    - "&fClick to sell all"

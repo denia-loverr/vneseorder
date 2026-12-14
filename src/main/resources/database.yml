@@ -1,0 +1,14 @@
+database:
+  type: sqlite
+  sqlite:
+    file: orders.db
+  mysql:
+    host: 127.0.0.1
+    port: 3306
+    database: vneseorder
+    username: vneseorder
+    password: ''
+  pool:
+    maximum-pool-size: 8
+    minimum-idle: 1
+    connection-timeout: 10000

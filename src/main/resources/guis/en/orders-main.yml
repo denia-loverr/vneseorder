@@ -1,0 +1,25 @@
+title: "&8ᴏʀᴅᴇʀs (Page %pages%)"
+previous-page:
+  name: "&#00FF81ʙᴀᴄᴋ"
+  lore:
+    - "&fClick to go to the previous page"
+next-page:
+  name: "&#00FF81ɴᴇxᴛ"
+  lore:
+    - "&fClick to go to the next page"
+sort:
+  name: "&#00FF81sᴏʀᴛ"
+filter:
+  name: "&#00FF81ғɪʟᴛᴇʀ"
+refresh:
+  name: "&#00FF81ᴏʀᴅᴇʀs"
+  lore:
+    - "&fClick to refresh"
+search:
+  name: "&#00FF81sᴇᴀʀᴄʜ"
+  lore:
+    - "&fClick to search"
+your-orders:
+  name: "&#00FF8Cʏᴏᴜʀ ᴏʀᴅᴇʀs"
+  lore:
+    - "&fClick to view your orders"

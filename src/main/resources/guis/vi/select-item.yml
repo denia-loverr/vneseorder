@@ -1,0 +1,21 @@
+title: "&8ᴄʜọɴ ᴠậᴛ ᴘʜẩᴍ"
+previous-page:
+  name: "&#74F6B1ᴛʀᴀɴɢ ᴛʀướᴄ"
+  lore:
+    - "&fXem trang trước"
+next-page:
+  name: "&#74F6B1ᴛʀᴀɴɢ sᴀᴜ"
+  lore:
+    - "&fXem trang sau"
+sort:
+  name: "&#74F6B1sắᴘ xếᴘ"
+  lore:
+    - "&fĐổi thứ tự"
+filter:
+  name: "&#74F6B1ʟọᴄ"
+  lore:
+    - "&fĐổi danh mục"
+search:
+  name: "&#74F6B1ᴛìᴍ ᴋɪếᴍ"
+  lore:
+    - "&fNhập từ khóa"

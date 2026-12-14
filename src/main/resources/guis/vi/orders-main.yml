@@ -1,0 +1,29 @@
+title: "&8đơɴ ᴛʜᴜ ᴍᴜᴀ (Page %pages%)"
+previous-page:
+  name: "&#74F6B1ᴛʀᴀɴɢ ᴛʀướᴄ"
+  lore:
+    - "&fXem trang trước"
+next-page:
+  name: "&#74F6B1ᴛʀᴀɴɢ sᴀᴜ"
+  lore:
+    - "&fXem trang sau"
+sort:
+  name: "&#74F6B1sắᴘ xếᴘ"
+  lore:
+    - "&fĐổi thứ tự"
+filter:
+  name: "&#74F6B1ʟọᴄ"
+  lore:
+    - "&fĐổi danh mục"
+refresh:
+  name: "&#74F6B1ʟàᴍ ᴍớɪ"
+  lore:
+    - "&fCập nhật đơn hàng"
+search:
+  name: "&#74F6B1ᴛìᴍ ᴋɪếᴍ"
+  lore:
+    - "&fNhập từ khóa"
+your-orders:
+  name: "&#74F6B1đơɴ ᴄủᴀ ᴛôɪ"
+  lore:
+    - "&fXem và tạo đơn"

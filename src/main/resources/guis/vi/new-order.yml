@@ -1,0 +1,21 @@
+title: "&8ᴛạᴏ đơɴ"
+cancel:
+  name: "&#74F6B1ǫᴜᴀʏ ʟạɪ"
+  lore:
+    - "&fQuay lại"
+item:
+  name: "&#74F6B1ᴠậᴛ ᴘʜẩᴍ"
+  lore:
+    - "&fĐã chọn: %selected%"
+amount:
+  name: "&#74F6B1số ʟượɴɢ"
+  lore:
+    - "&fSố lượng: %amount%"
+price:
+  name: "&#74F6B1đơɴ ɢɪá"
+  lore:
+    - "&fGiá mỗi món: $%price%"
+confirm:
+  name: "&#74F6B1xáᴄ ɴʜậɴ"
+  lore:
+    - "&fTổng: $%total%"

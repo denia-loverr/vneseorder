@@ -1,0 +1,19 @@
+name: vneseorder
+version: '1.0'
+main: vn.order.OrderPlugin
+api-version: '26.1'
+folia-supported: true
+depend: [Vault]
+softdepend: [vneseeco, ViaVersion, MarisSettings]
+libraries:
+  - ${libraries}
+commands:
+  order:
+    usage: /order [từ khóa]
+  orders:
+    usage: /orders [từ khóa]
+  orderadmin:
+    usage: /orderadmin reload
+permissions:
+  vneseorder.admin: {default: op}
+  order.limit.*: {default: false}

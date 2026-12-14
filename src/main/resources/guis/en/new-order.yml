@@ -1,0 +1,25 @@
+title: "&8ᴏʀᴅᴇʀs -> New Order"
+cancel:
+  name: "&#FF0000ᴄᴀɴᴄᴇʟ"
+  lore:
+    - "&fClick to return"
+item:
+  name: "&#00FF81ɪᴛᴇᴍ"
+  lore:
+    - "&fClick to choose item"
+    - "&8(%selected%)"
+amount:
+  name: "&#00FF81ᴀᴍᴏᴜɴᴛ"
+  lore:
+    - "&fClick to type number of items"
+    - "&8(%amount%)"
+price:
+  name: "&#00FF81ᴘʀɪᴄᴇ"
+  lore:
+    - "&fClick to type the price per item"
+    - "&8($%price%)"
+confirm:
+  name: "&aᴄᴏɴғɪʀᴍ"
+  lore:
+    - "&fClick to confirm order"
+    - "&8(Total: $%total%)"

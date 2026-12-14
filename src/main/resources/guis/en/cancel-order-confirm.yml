@@ -1,0 +1,9 @@
+title: "&8ᴏʀᴅᴇʀs -> Cancel Order"
+cancel:
+  name: "&#FF0000ᴄᴀɴᴄᴇʟ"
+  lore:
+    - "&fClick to return"
+confirm:
+  name: "&aᴄᴏɴғɪʀᴍ"
+  lore:
+    - "&fClick to cancel order"

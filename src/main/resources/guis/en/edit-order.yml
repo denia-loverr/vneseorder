@@ -1,0 +1,10 @@
+title: "&8ᴏʀᴅᴇʀs -> Edit Order"
+collect:
+  name: "&#00FF8Cᴄᴏʟʟᴇᴄᴛ"
+  lore:
+    - "&fClick to collect items"
+
+cancel-order:
+  name: "&#00FF81ᴄᴀɴᴄᴇʟ"
+  lore:
+    - "&fClick to cancel this order"

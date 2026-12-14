@@ -1,0 +1,17 @@
+title: "&8ᴏʀᴅᴇʀs -> Select Item"
+previous-page:
+  name: "&#00FF81ʙᴀᴄᴋ"
+  lore:
+    - "&fClick to go to the previous page"
+next-page:
+  name: "&#00FF81ɴᴇxᴛ"
+  lore:
+    - "&fClick to go to the next page"
+sort:
+  name: "&#00FF81sᴏʀᴛ"
+filter:
+  name: "&#00FF81ғɪʟᴛᴇʀ"
+search:
+  name: "&#00FF81sᴇᴀʀᴄʜ"
+  lore:
+    - "&fClick to search"

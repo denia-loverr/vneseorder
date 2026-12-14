@@ -1,0 +1,10 @@
+title: "&8ᴏʀᴅᴇʀs -> Confirm Delivery"
+cancel:
+  name: "&#FF0000ᴄᴀɴᴄᴇʟ"
+  lore:
+    - "&fClick go back"
+confirm:
+  name: "&aᴄᴏɴғɪʀᴍ"
+  lore:
+    - "&fClick to confirm order"
+    - "&8($%total_earn%)"

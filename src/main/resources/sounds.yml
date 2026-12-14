@@ -1,0 +1,28 @@
+button-click:
+  sound: UI_BUTTON_CLICK
+  volume: 1.0
+  pitch: 1.0
+page-turn:
+  sound: ITEM_BOOK_PAGE_TURN
+  volume: 1.0
+  pitch: 1.0
+refresh:
+  sound: BLOCK_NOTE_BLOCK_PLING
+  volume: 1.0
+  pitch: 1.2
+success:
+  sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  volume: 1.0
+  pitch: 1.0
+fail:
+  sound: BLOCK_NOTE_BLOCK_BASS
+  volume: 1.0
+  pitch: 0.8
+delivering:
+  sound: ENTITY_MINECART_RIDING
+  volume: 0.6
+  pitch: 1.0
+delivered:
+  sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  volume: 1.0
+  pitch: 1.0

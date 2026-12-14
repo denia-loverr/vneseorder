@@ -1,0 +1,28 @@
+errors:
+  not-enough-money: '&cYou do not have enough money.'
+  order-limit: '&cYou have reached your order limit.'
+success:
+  order-created: '&#00FF81Your order has been created.'
+  order-delivered: '&#00FF81%deliverer% &7delivered &#00FF81%amount_formatted% %item%'
+  order-complete: '&7Your &#00FF81%item% &7order is complete!'
+sign:
+  search:
+    - ""
+    - '§0↑↑↑↑↑↑↑↑↑↑↑↑'
+    - "§0Search"
+    - ""
+  amount:
+    - ""
+    - "Type Amount"
+    - '§0↑↑↑↑↑↑↑↑↑↑↑↑'
+    - ""
+  price:
+    - ""
+    - "Type Price"
+    - '§0↑↑↑↑↑↑↑↑↑↑↑↑'
+    - ""
+  ignored-lines:
+    - ""
+    - '§0↑↑↑↑↑↑↑↑↑↑↑↑'
+    - "§0Search"
+    - ""

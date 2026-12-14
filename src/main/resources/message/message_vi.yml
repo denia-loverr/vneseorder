@@ -1,0 +1,28 @@
+errors:
+  not-enough-money: '&cSố dư không đủ.'
+  order-limit: '&cĐã đạt giới hạn đơn hàng.'
+success:
+  order-created: '&aĐã tạo đơn hàng.'
+  order-delivered: '&a%deliverer% đã giao %amount_formatted% %item%.'
+  order-complete: '&aĐơn %item% đã hoàn tất.'
+sign:
+  search:
+    - ""
+    - '§0↑↑↑↑↑↑↑↑↑↑↑↑'
+    - "§0Search"
+    - ""
+  amount:
+    - ""
+    - "Type Amount"
+    - '§0↑↑↑↑↑↑↑↑↑↑↑↑'
+    - ""
+  price:
+    - ""
+    - "Type Price"
+    - '§0↑↑↑↑↑↑↑↑↑↑↑↑'
+    - ""
+  ignored-lines:
+    - ""
+    - '§0↑↑↑↑↑↑↑↑↑↑↑↑'
+    - "§0Search"
+    - ""

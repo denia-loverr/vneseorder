@@ -1,0 +1,37 @@
+# Main language used for GUI and messages.
+# Supported values in this build: en, vi
+language: vi
+
+order:
+  default-limit: 5
+  # Maximum amount a player can enter when creating an order.
+  max-amount: 10000000
+
+  # Auto-expire unfinished orders after this many days.
+  expire-days: 7
+
+  # Keep finished/cancelled orders for this many days before deleting.
+  delete-after-completed-days: 60
+
+  # Legacy value kept for compatibility with older configs.
+  delete-after-expired-days: 60
+
+  # Ticks between action bar animation frames while delivery is processing.
+  delivery-animation-ticks: 20
+
+  # Delay before payment becomes eligible. Items are recorded immediately.
+  delivery-complete-delay-ticks: 60
+
+  # How many collected items are previewed in the edit-order menu lore.
+  collect-preview-lines: 6
+
+  # Distance in front of the player when using the "drop loot" button.
+  collect-drop-distance: 0.6
+
+  # Initial velocity applied to dropped items from the collect menu.
+  collect-drop-velocity: 0.28
+
+sound:
+  # Prevent the same non-button sound from spamming too quickly.
+  repeat-cooldown-ms: 180
+

@@ -1,0 +1,15 @@
+package vn.order.gui;
+
+public enum Screen {
+    MAIN,
+    YOUR_ORDERS,
+    NEW_ORDER,
+    SELECT_ITEM,
+    EDIT_ORDER,
+    COLLECT_ITEMS,
+    DELIVER_ITEMS,
+    CONFIRM_DELIVERY,
+    CANCEL_ORDER_CONFIRM,
+    CONFIRM_SELL,
+    PICK_ENCHANTS
+}

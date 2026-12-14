@@ -1,0 +1,17 @@
+title: "&8ᴘɪᴄᴋ ᴇɴᴄʜᴀɴᴛs"
+previous-page:
+  name: "&#00FF81ʙᴀᴄᴋ"
+  lore:
+    - "&fClick to go to the previous page"
+next-page:
+  name: "&#00FF81ɴᴇxᴛ"
+  lore:
+    - "&fClick to go to the next page"
+cancel:
+  name: "&#FF0000ᴄᴀɴᴄᴇʟ"
+  lore:
+    - "&fClick to return"
+confirm:
+  name: "&aᴄᴏɴғɪʀᴍ"
+  lore:
+    - "&fClick to confirm enchants"
