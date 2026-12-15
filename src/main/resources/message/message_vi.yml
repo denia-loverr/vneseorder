@@ -5,6 +5,23 @@ success:
   order-created: '&aĐã tạo đơn hàng.'
   order-delivered: '&a%deliverer% đã giao %amount_formatted% %item%.'
   order-complete: '&aĐơn %item% đã hoàn tất.'
+category-labels:
+  all: 'Tất cả'
+  blocks: 'Khối'
+  tools: 'Công cụ'
+  food: 'Thức ăn'
+  combat: 'Trang bị chiến đấu'
+  potions: 'Thuốc'
+  books: 'Sách'
+  ingredients: 'Nguyên liệu'
+  utilities: 'Đồ tiện ích'
+sort-labels:
+  most_paid: 'Tổng giá cao nhất'
+  most_delivered: 'Đã giao nhiều nhất'
+  recently_listed: 'Mới nhất'
+  most_money_per_item: 'Đơn giá cao nhất'
+  a_z: 'Tên từ A đến Z'
+  z_a: 'Tên từ Z đến A'
 sign:
   search:
     - ""

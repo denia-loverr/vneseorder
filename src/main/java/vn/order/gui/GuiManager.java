@@ -135,8 +135,8 @@ public final class GuiManager {
                 pageIds.add(order.id());
             }
             holder.setPageOrderIds(pageIds);
-            inventory.setItem(47, button(Material.CAULDRON, "orders-main", "sort", verticalLore(MAIN_SORTS.stream().map(OrderSort::display).toList(), state.sort().display())));
-            inventory.setItem(48, button(Material.HOPPER, "orders-main", "filter", verticalLore(MAIN_FILTERS.stream().map(OrderCategory::display).toList(), state.category().display())));
+            inventory.setItem(47, button(Material.CAULDRON, "orders-main", "sort", sortLore(MAIN_SORTS, state.sort())));
+            inventory.setItem(48, button(Material.HOPPER, "orders-main", "filter", categoryLore(state.category())));
             inventory.setItem(49, button(Material.MAP, "orders-main", "refresh", lore("orders-main", "refresh.lore")));
             inventory.setItem(50, button(Material.OAK_SIGN, "orders-main", "search", lore("orders-main", "search.lore")));
             inventory.setItem(51, button(Material.CHEST, "orders-main", "your-orders", lore("orders-main", "your-orders.lore")));
@@ -216,8 +216,8 @@ public final class GuiManager {
             pageIds.add((long) material.ordinal());
         }
         holder.setPageOrderIds(pageIds);
-        inventory.setItem(48, button(Material.CAULDRON, "select-item", "sort", verticalLore(SELECT_SORTS.stream().map(OrderSort::display).toList(), state.sort().display())));
-        inventory.setItem(49, button(Material.HOPPER, "select-item", "filter", verticalLore(MAIN_FILTERS.stream().map(OrderCategory::display).toList(), state.category().display())));
+        inventory.setItem(48, button(Material.CAULDRON, "select-item", "sort", sortLore(SELECT_SORTS, state.sort())));
+        inventory.setItem(49, button(Material.HOPPER, "select-item", "filter", categoryLore(state.category())));
         inventory.setItem(50, button(Material.OAK_SIGN, "select-item", "search", lore("select-item", "search.lore")));
         applyPaging(inventory, state.page(), materials.size(), "select-item");
         openTrackedInventory(player, inventory);
@@ -1089,8 +1089,16 @@ public final class GuiManager {
         return Text.item(new ItemStack(material), name(gui, key + ".name"), lore);
     }
 
-    private List<String> verticalLore(List<String> options, String selected) {
-        return options.stream().map(line -> (line.equalsIgnoreCase(selected) ? "&#74F6B1• " : "&f• ") + line).map(Text::color).toList();
+    private List<String> sortLore(List<OrderSort> options, OrderSort selected) {
+        var labels = plugin.getConfigRegistry().messages().config();
+        return options.stream().map(sort -> (sort == selected ? "&#74F6B1• " : "&f• ")
+                + labels.getString("sort-labels." + sort.name().toLowerCase(Locale.ROOT), sort.display())).toList();
+    }
+
+    private List<String> categoryLore(OrderCategory selected) {
+        var labels = plugin.getConfigRegistry().messages().config();
+        return MAIN_FILTERS.stream().map(category -> (category == selected ? "&#74F6B1• " : "&f• ")
+                + labels.getString("category-labels." + category.name().toLowerCase(Locale.ROOT), category.display())).toList();
     }
 
     private void applyPaging(Inventory inventory, int page, int totalEntries, String gui) {
